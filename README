@@ -1,0 +1,138 @@
+# 🍔 KI MASSA! - Sistema de Delivery
+
+> 🚀 Sistema de gerenciamento de delivery desenvolvido em Java com foco em regras de negócio e integração com banco de dados.
+
+---
+
+## 👥 Equipe
+
+* **Beatriz Gonçalves da Silva** – RGM: 42640954
+* **Enzo Moraes Sousa** – RGM: 47766786
+* **Breno Brasil da Silva** – RGM: 48365963
+* **Jean Phillipe Ferreira Lopes** – RGM: 48186066
+
+---
+
+## 🎯 Visão Geral
+
+O **KI MASSA!** é um sistema de delivery desenvolvido em **Java (CLI)** que simula o funcionamento de uma plataforma real de pedidos, permitindo o gerenciamento completo de:
+
+* Restaurantes
+* Produtos
+* Clientes
+* Entregadores
+* Pedidos
+
+O sistema aplica regras de negócio reais, como cálculo automático de valores, controle de entregas e gerenciamento de disponibilidade de entregadores.
+
+---
+
+## ⚙️ Funcionalidades
+
+* Cadastro de restaurantes, produtos e clientes
+* Gerenciamento de entregadores (disponibilidade)
+* Criação e acompanhamento de pedidos
+* Cálculo automático do valor total
+* Aplicação de descontos progressivos
+* Atribuição automática de entregadores
+* Histórico de pedidos
+
+---
+
+## 🏗️ Arquitetura (POO)
+
+O sistema foi estruturado utilizando conceitos de **Programação Orientada a Objetos**, com separação clara de responsabilidades:
+
+* **Restaurante** → Gerencia parceiros e cardápios
+* **Produto** → Representa itens disponíveis
+* **Cliente** → Dados e histórico de pedidos
+* **Entregador** → Controle de status e disponibilidade
+* **Pedido** → Regras de negócio e processamento
+* **ItemPedido** → Associação entre pedido e produtos
+
+---
+
+## 🧠 Regras de Negócio
+
+### 🧾 Cálculo do Pedido
+
+O valor final do pedido é calculado automaticamente com base em:
+
+* Subtotal dos produtos
+* Descontos progressivos:
+
+  * 5% → pedidos acima de R$ 100
+  * 10% → pedidos acima de R$ 200
+  * 15% → pedidos acima de R$ 300
+* Taxa fixa de entrega: **R$ 8,00**
+
+---
+
+### 📊 Saída do Sistema
+
+O sistema exibe um resumo detalhado contendo:
+
+* Subtotal
+* Valor do desconto
+* Taxa de entrega
+* Valor total final
+
+---
+
+### 🚚 Entregas
+
+* Verificação automática de disponibilidade
+* Atualização de status para **“em entrega”**
+* Controle do fluxo do pedido até a finalização
+
+---
+
+## 🛠️ Tecnologias
+
+* ☕ **Java (POO)**
+* 🐘 **PostgreSQL**
+* 🔌 **JDBC**
+
+---
+
+## ▶️ Como Executar
+
+### 🔧 Compilar
+
+```bash
+javac Main.java
+```
+
+### ▶️ Executar
+
+```bash
+java Main
+```
+
+---
+
+## 🧪 Aprendizados
+
+Este projeto demonstra:
+
+* Aplicação prática de **POO**
+* Implementação de **regras de negócio reais**
+* Integração com **banco de dados relacional**
+* Organização de código em sistemas estruturados
+
+---
+
+## 📌 Contexto Acadêmico
+
+Projeto desenvolvido para as disciplinas de:
+
+* Programação Orientada a Objetos
+* Banco de Dados
+
+Com foco na integração entre lógica de aplicação e persistência de dados.
+
+---
+
+## 🏆 Destaque
+
+Projeto focado em simular um sistema real de delivery, com atenção especial às regras de negócio e organização orientada a objetos.

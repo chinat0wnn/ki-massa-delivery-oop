@@ -1,0 +1,5 @@
+CREATE TABLE entregador (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    disponivel BOOLEAN DEFAULT TRUE
+);
