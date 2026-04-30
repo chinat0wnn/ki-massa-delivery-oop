@@ -1,0 +1,191 @@
+🍔 KI MASSA! - Sistema de Delivery (CP2)
+=========================================
+
+=== MENU PRINCIPAL ===
+1 - Cadastrar Cliente
+2 - Cadastrar Entregador
+3 - Cadastrar Restaurante
+4 - Adicionar Produto ao Restaurante
+5 - Fazer Pedido
+6 - Listar Todos os Usuários
+7 - Buscar Usuário por Nome
+8 - Buscar Usuário por ID
+9 - Listar Pedidos
+0 - Sair
+Escolha: 1
+
+--- Cadastrar Cliente ---
+Nome: Breno
+Telefone: 11999999999
+Endereço: Rua Paulista, 1000
+✅ Cliente cadastrado com sucesso! (ID: 1)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 2
+
+--- Cadastrar Entregador ---
+Nome: Carlos
+Telefone: 11888888888
+Veículo (Moto/Bicicleta/Carro): Moto
+✅ Entregador cadastrado com sucesso! (ID: 2)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 3
+
+--- Cadastrar Restaurante ---
+Nome: Forneria KI MASSA
+Telefone: 11777777777
+Categoria (Lanches/Pizzaria/Japonesa/etc): Pizzaria
+✅ Restaurante cadastrado com sucesso! (ID: 3)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 4
+
+--- Adicionar Produto ao Restaurante ---
+Restaurantes disponíveis:
+1. Forneria KI MASSA (Pizzaria)
+Escolha o restaurante: 1
+Nome do produto: Pizza Marguerita
+Preço: R$ 45.00
+✅ Produto 'Pizza Marguerita' adicionado ao cardápio de Forneria KI MASSA!
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 4
+
+--- Adicionar Produto ao Restaurante ---
+Restaurantes disponíveis:
+1. Forneria KI MASSA (Pizzaria)
+Escolha o restaurante: 1
+Nome do produto: Pizza Calabresa
+Preço: R$ 40.00
+✅ Produto 'Pizza Calabresa' adicionado ao cardápio de Forneria KI MASSA!
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 5
+
+--- Fazer Pedido ---
+
+Clientes:
+1. Breno - Rua Paulista, 1000
+Escolha o cliente: 1
+
+Restaurantes:
+1. Forneria KI MASSA (Pizzaria) - 2 produto(s)
+Escolha o restaurante: 1
+
+--- Cardápio do Restaurante Forneria KI MASSA ---
+1. Pizza Marguerita - R$ 45.00
+2. Pizza Calabresa - R$ 40.00
+-------------------------------------------------
+0 - Finalizar seleção de itens
+
+Escolha um produto: 1
+Quantidade: 2
+✅ Pizza Marguerita x2 adicionado!
+
+Restaurantes disponíveis:
+...
+Escolha um produto: 2
+Quantidade: 1
+✅ Pizza Calabresa x1 adicionado!
+
+Escolha um produto: 0
+
+Possui cupom de desconto? (S/N): S
+Digite o cupom: BEMVINDO10
+✅ Cupom 'BEMVINDO10' aplicado com sucesso!
+
+Entregadores disponíveis:
+1. [Usuário] Carlos (ID: 2)
+Escolha o entregador (0 para pular): 1
+🚚 Entregador Carlos atribuído ao pedido #1!
+
+========================================
+         RESUMO DO PEDIDO #1
+========================================
+Cliente: Breno
+Endereço: Rua Paulista, 1000
+Restaurante: Forneria KI MASSA
+Status: FINALIZADO
+
+--- ITENS DO PEDIDO ---
+  2x Pizza Marguerita - R$ 90.00
+  1x Pizza Calabresa - R$ 40.00
+
+--- VALORES ---
+  Subtotal:      R$ 130.00
+  Desconto:      R$ 13.00 (cupom: BEMVINDO10)
+  Taxa entrega:  R$ 8.00
+  TOTAL:         R$ 125.00
+========================================
+Entregador: Carlos (Moto)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 6
+
+========================================
+   TODOS OS USUÁRIOS (POLIMORFISMO)
+========================================
+
+=== Informações do Usuário ===
+ID: 1
+Tipo: Cliente
+Nome: Breno
+Telefone: 11999999999
+Endereço: Rua Paulista, 1000
+Pedidos Realizados: 1
+----------------------------------------
+
+=== Informações do Usuário ===
+ID: 2
+Tipo: Entregador
+Nome: Carlos
+Telefone: 11888888888
+Veículo: Moto
+Disponível: true
+Entregas Realizadas: 1
+----------------------------------------
+
+=== Informações do Usuário ===
+ID: 3
+Tipo: Restaurante
+Nome: Forneria KI MASSA
+Telefone: 11777777777
+Categoria: Pizzaria
+Total de Produtos no Cardápio: 2
+----------------------------------------
+
+Total: 3 usuário(s)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 7
+
+Digite o nome para buscar: Breno
+✅ Usuário encontrado:
+=== Informações do Usuário ===
+ID: 1
+Tipo: Cliente
+Nome: Breno
+...
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 9
+
+--- Histórico de Pedidos ---
+Pedido #1 | Breno | FINALIZADO | R$ 125.00
+
+Total: 1 pedido(s)
+
+=== MENU PRINCIPAL ===
+...
+Escolha: 0
+
+👋 Obrigado por usar o KI MASSA! Até a próxima!
